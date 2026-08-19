@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita Otomotif - Top Stories</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border: 2px solid #000;
+            padding: 10px;
+        }
+        .header {
+            text-align: center;
+            background-color: #ffffff;
+            color: #cc0000;
+            font-size: 24px;
+            font-weight: bold;
+            padding: 10px 0;
+            border-bottom: 2px solid #000;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        table.main-grid {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table.main-grid td {
+            width: 50%;
+            vertical-align: top;
+            padding: 12px;
+            border: 1px solid #ccc;
+        }
+        .news-card {
+            text-decoration: none;
+            color: #333;
+            display: block;
+        }
+        .news-card:hover .news-title {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+        .img-container {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+            background-color: #eee;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+        }
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .news-title {
+            font-weight: bold;
+            font-size: 15px;
+            color: #111;
+            line-height: 1.4;
+        }
+        .bullet {
+            color: #cc0000;
+            margin-right: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">TOP STORIES</div>
+    
+    <table class="main-grid">
+        <tr>
+            <!-- 1. Vesmet -->
+            <td>
+                <a href="vesmet.html" class="news-card">
+                    <div class="img-container">
+                        <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/115/MTA-163877479/vespa_vespa_full01.jpg" alt="Vespa Matic">
+                    </div>
+                    <div class="news-title"><span class="bullet">•</span> Pesona Vesmet (Vespa Matic) Jadi Tren Gaya Hidup Anak Muda Urban</div>
+                </a>
+            </td>
+            <!-- 2. Aerox -->
+            <td>
+                <a href="aerox.html" class="news-card">
+                    <div class="img-container">
+                        <img src="https://yamahacianjur.com/wp-content/uploads/2023/10/AEROX-ABS.jpg" alt="Yamaha Aerox">
+                    </div>
+                    <div class="news-title"><span class="bullet">•</span> Yamaha Aerox Hadirkan Fitur Sporty dan Performa Mesin Makin Tangguh</div>
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <!-- 3. Mobil Alphard -->
+            <td>
+                <a href="alphard.html" class="news-card">
+                    <div class="img-container">
+                        <img src="https://res.cloudinary.com/mufautoshow/image/upload/f_auto,f_auto/w_1200/v1621137839/moas/news/1621137832_toyota-alphard-transformers-mpv-mewah-terbaik-di-indonesia.png" alt="Mobil Alphard">
+                    </div>
+                    <div class="news-title"><span class="bullet">•</span> Mobil Alphard Generasi Terbaru Tawarkan Kemewahan Kelas Atas</div>
+                </a>
+            </td>
+            <!-- 4. Bus Pariwisata -->
+            <td>
+                <a href="bus pariwisata.html" class="news-card">
+                    <div class="img-container">
+                        <img src="https://www.busmustikaholiday.com/assets/images/bus/bigbus_jetbus_3___legrest_f3b.jpg" alt="Bus Pariwisata">
+                    </div>
+                    <div class="news-title"><span class="bullet">•</span> Bus Pariwisata Premium Lengkap Fasilitas Mewah Siap Manjakan Wisatawan</div>
+                </a>
+            </td>
+        </tr>
+    </table>
+</div>
+
+</body>
+</html>
